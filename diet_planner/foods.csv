@@ -1,0 +1,15 @@
+food,protein,carbs,fat,calories,type
+egg,6,1,5,78,protein
+chicken breast,31,0,3,165,protein
+paneer,18,3,20,260,protein
+tofu,8,2,4,90,protein
+rice,2,28,0,130,carb
+oats,5,27,3,150,carb
+potato,2,17,0,77,carb
+bread,4,20,1,110,carb
+banana,1,27,0,105,fruit
+apple,0,25,0,95,fruit
+milk,8,12,5,150,dairy
+yogurt,10,4,5,100,dairy
+peanut butter,8,6,16,190,fat
+almonds,6,6,14,170,fat
